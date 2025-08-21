@@ -1,0 +1,9 @@
+services: 
+ mginx:
+  image: nginx:latest
+  container_name: nginx-wed-jesus09
+  ports:
+  -"8088:80"
+  volumes:
+  - ../wed:/usr/share/nginx/html:ro
+  restart: unless-stopped
